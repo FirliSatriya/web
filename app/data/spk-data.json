@@ -1,0 +1,2244 @@
+{
+  "heroes": [
+    {
+      "id": "H001",
+      "name": "AAMON",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 1.75,
+        "Mobility": 4.25,
+        "Utility": 2.75,
+        "Durability": 1.75,
+        "Offense": 5.0
+      }
+    },
+    {
+      "id": "H002",
+      "name": "AKAI",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 4.0,
+        "Mobility": 3.5,
+        "Utility": 4.75,
+        "Durability": 5.0,
+        "Offense": 2.25
+      }
+    },
+    {
+      "id": "H003",
+      "name": "ALDOUS",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.5,
+        "Mobility": 2.0,
+        "Utility": 1.5,
+        "Durability": 2.75,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H004",
+      "name": "ALICE",
+      "class": "MAGE, TANK",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING",
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.25,
+        "Mobility": 4.0,
+        "Utility": 3.5,
+        "Durability": 4.25,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H005",
+      "name": "ALPHA",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.25,
+        "Mobility": 3.25,
+        "Utility": 3.0,
+        "Durability": 3.75,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H006",
+      "name": "ALUCARD",
+      "class": "ASSASSIN, FIGHTER",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.25,
+        "Mobility": 4.0,
+        "Utility": 2.25,
+        "Durability": 3.5,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H007",
+      "name": "ANGELA",
+      "class": "SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.75,
+        "Mobility": 2.0,
+        "Utility": 3.25,
+        "Durability": 1.75,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H008",
+      "name": "ARGUS",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 1.75,
+        "Mobility": 2.0,
+        "Utility": 1.5,
+        "Durability": 3.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H009",
+      "name": "ARLOTT",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.75,
+        "Mobility": 3.5,
+        "Utility": 4.5,
+        "Durability": 4.5,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H010",
+      "name": "ATLAS",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 4.25,
+        "Mobility": 2.5,
+        "Utility": 3.75,
+        "Durability": 3.0,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H011",
+      "name": "AULUS",
+      "class": "FIGHTER",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 1.0,
+        "Mobility": 1.5,
+        "Utility": 1.0,
+        "Durability": 1.5,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H012",
+      "name": "AURORA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.0,
+        "Mobility": 1.75,
+        "Utility": 3.5,
+        "Durability": 1.75,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H013",
+      "name": "BADANG",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 4.0,
+        "Mobility": 3.5,
+        "Utility": 4.25,
+        "Durability": 3.25,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H014",
+      "name": "BALMOND",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 2.0,
+        "Mobility": 3.0,
+        "Utility": 1.25,
+        "Durability": 3.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H015",
+      "name": "BANE",
+      "class": "FIGHTER, MAGE",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING",
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 2.75,
+        "Mobility": 3.0,
+        "Utility": 3.0,
+        "Durability": 3.0,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H016",
+      "name": "BARATS",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.0,
+        "Mobility": 2.25,
+        "Utility": 3.75,
+        "Durability": 4.0,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H017",
+      "name": "BAXIA",
+      "class": "TANK",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 3.75,
+        "Mobility": 4.0,
+        "Utility": 4.0,
+        "Durability": 4.75,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H018",
+      "name": "BEATRIX",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 1.75,
+        "Mobility": 2.0,
+        "Utility": 3.75,
+        "Durability": 1.25,
+        "Offense": 4.75
+      }
+    },
+    {
+      "id": "H019",
+      "name": "BELERICK",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 4.0,
+        "Mobility": 2.25,
+        "Utility": 4.0,
+        "Durability": 4.0,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H020",
+      "name": "BENEDETTA",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 1.0,
+        "Mobility": 4.75,
+        "Utility": 4.25,
+        "Durability": 3.5,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H021",
+      "name": "BRODY",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 3.0,
+        "Mobility": 2.0,
+        "Utility": 3.0,
+        "Durability": 1.75,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H022",
+      "name": "BRUNO",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 1.0,
+        "Mobility": 2.0,
+        "Utility": 3.0,
+        "Durability": 1.75,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H023",
+      "name": "CARMILLA",
+      "class": "SUPPORT, TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 4.75,
+        "Mobility": 3.25,
+        "Utility": 4.0,
+        "Durability": 4.0,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H024",
+      "name": "CECILION",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 3.0,
+        "Mobility": 2.25,
+        "Utility": 3.0,
+        "Durability": 1.5,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H025",
+      "name": "CHANG E",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 1.0,
+        "Mobility": 1.25,
+        "Utility": 1.0,
+        "Durability": 1.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H026",
+      "name": "CHIP",
+      "class": "SUPPORT, TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.75,
+        "Mobility": 5.0,
+        "Utility": 5.0,
+        "Durability": 4.25,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H027",
+      "name": "CHOU",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.75,
+        "Mobility": 4.5,
+        "Utility": 5.0,
+        "Durability": 4.75,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H028",
+      "name": "CICI",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.5,
+        "Mobility": 3.5,
+        "Utility": 3.75,
+        "Durability": 3.75,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H029",
+      "name": "CLINT",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 2.5,
+        "Mobility": 2.0,
+        "Utility": 3.0,
+        "Durability": 2.0,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H030",
+      "name": "CLAUDE",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 2.0,
+        "Mobility": 2.75,
+        "Utility": 3.5,
+        "Durability": 2.25,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H031",
+      "name": "CYCLOPS",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.75,
+        "Mobility": 1.25,
+        "Utility": 2.0,
+        "Durability": 1.0,
+        "Offense": 2.5
+      }
+    },
+    {
+      "id": "H032",
+      "name": "DIGGIE",
+      "class": "SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 3.75,
+        "Mobility": 2.0,
+        "Utility": 4.0,
+        "Durability": 3.25,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H033",
+      "name": "DYROTH",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 2.25,
+        "Mobility": 3.5,
+        "Utility": 3.25,
+        "Durability": 3.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H034",
+      "name": "EDITH",
+      "class": "MARKSMAN, TANK",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 3.25,
+        "Mobility": 3.0,
+        "Utility": 4.0,
+        "Durability": 3.5,
+        "Offense": 2.5
+      }
+    },
+    {
+      "id": "H035",
+      "name": "ESMERALDA",
+      "class": "MAGE, TANK",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.5,
+        "Mobility": 3.5,
+        "Utility": 3.25,
+        "Durability": 3.75,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H036",
+      "name": "ESTES",
+      "class": "SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.25,
+        "Mobility": 1.5,
+        "Utility": 3.25,
+        "Durability": 2.25,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H037",
+      "name": "EUDORA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 3.0,
+        "Mobility": 1.0,
+        "Utility": 2.75,
+        "Durability": 1.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H038",
+      "name": "FANNY",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 1.0,
+        "Mobility": 5.0,
+        "Utility": 2.75,
+        "Durability": 1.5,
+        "Offense": 5.0
+      }
+    },
+    {
+      "id": "H039",
+      "name": "FARAMIS",
+      "class": "MAGE, SUPPORT",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.25,
+        "Mobility": 2.75,
+        "Utility": 4.0,
+        "Durability": 3.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H040",
+      "name": "FLORYN",
+      "class": "SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.25,
+        "Mobility": 2.0,
+        "Utility": 3.5,
+        "Durability": 2.0,
+        "Offense": 1.25
+      }
+    },
+    {
+      "id": "H041",
+      "name": "FRANCO",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 3.75,
+        "Mobility": 2.0,
+        "Utility": 4.0,
+        "Durability": 3.25,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H042",
+      "name": "FREDRINN",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.75,
+        "Mobility": 4.5,
+        "Utility": 5.0,
+        "Durability": 5.0,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H043",
+      "name": "FREYA",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 2.75,
+        "Mobility": 2.75,
+        "Utility": 2.0,
+        "Durability": 3.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H044",
+      "name": "GATOTKACA",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 4.5,
+        "Mobility": 4.0,
+        "Utility": 5.0,
+        "Durability": 5.0,
+        "Offense": 2.5
+      }
+    },
+    {
+      "id": "H045",
+      "name": "GLOO",
+      "class": "TANK",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.0,
+        "Mobility": 3.0,
+        "Utility": 4.25,
+        "Durability": 5.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H046",
+      "name": "GORD",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.25,
+        "Mobility": 1.25,
+        "Utility": 2.0,
+        "Durability": 1.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H047",
+      "name": "GRANGER",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 1.0,
+        "Mobility": 3.5,
+        "Utility": 2.5,
+        "Durability": 2.25,
+        "Offense": 4.75
+      }
+    },
+    {
+      "id": "H048",
+      "name": "GROCK",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 3.75,
+        "Mobility": 2.75,
+        "Utility": 5.0,
+        "Durability": 4.75,
+        "Offense": 2.5
+      }
+    },
+    {
+      "id": "H049",
+      "name": "GUINEVERRE",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 2.25,
+        "Mobility": 3.75,
+        "Utility": 3.0,
+        "Durability": 3.5,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H050",
+      "name": "GUSION",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING",
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 1.0,
+        "Mobility": 4.75,
+        "Utility": 2.75,
+        "Durability": 2.75,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H051",
+      "name": "HANABI",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.0,
+        "Crowd Control": 2.0,
+        "Mobility": 1.5,
+        "Utility": 2.75,
+        "Durability": 1.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H052",
+      "name": "HANZO",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.0,
+        "Mobility": 3.0,
+        "Utility": 2.75,
+        "Durability": 2.25,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H053",
+      "name": "HARITH",
+      "class": "MAGE",
+      "roles": [
+        "GOLD LANE",
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.5,
+        "Mobility": 4.5,
+        "Utility": 3.25,
+        "Durability": 3.5,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H054",
+      "name": "HARLEY",
+      "class": "ASSASSIN, MAGE",
+      "roles": [
+        "JUNGLING",
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.0,
+        "Mobility": 4.5,
+        "Utility": 2.5,
+        "Durability": 2.75,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H055",
+      "name": "HAYABUSA",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 1.0,
+        "Mobility": 4.75,
+        "Utility": 2.5,
+        "Durability": 2.5,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H056",
+      "name": "HELCURT",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.0,
+        "Mobility": 4.75,
+        "Utility": 3.0,
+        "Durability": 3.0,
+        "Offense": 5.0
+      }
+    },
+    {
+      "id": "H057",
+      "name": "HILDA",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 2.25,
+        "Mobility": 3.25,
+        "Utility": 4.0,
+        "Durability": 4.25,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H058",
+      "name": "HYLOS",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.0,
+        "Mobility": 3.25,
+        "Utility": 5.0,
+        "Durability": 4.75,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H059",
+      "name": "IRITHEL",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 2.75,
+        "Mobility": 2.75,
+        "Utility": 3.25,
+        "Durability": 2.5,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H060",
+      "name": "IXIA",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 2.75,
+        "Mobility": 1.75,
+        "Utility": 2.5,
+        "Durability": 1.75,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H061",
+      "name": "JAWHEAD",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 2.75,
+        "Mobility": 2.75,
+        "Utility": 3.0,
+        "Durability": 3.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H062",
+      "name": "JOHNSON",
+      "class": "SUPPORT, TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 4.0,
+        "Mobility": 3.75,
+        "Utility": 3.0,
+        "Durability": 3.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H063",
+      "name": "JOY",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.0,
+        "Mobility": 4.5,
+        "Utility": 3.25,
+        "Durability": 2.5,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H064",
+      "name": "JULIAN",
+      "class": "ASSASSIN, FIGHTER",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 3.25,
+        "Mobility": 4.5,
+        "Utility": 3.5,
+        "Durability": 2.5,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H065",
+      "name": "KADITA",
+      "class": "ASSASSIN, MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.25,
+        "Mobility": 3.25,
+        "Utility": 4.0,
+        "Durability": 3.0,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H066",
+      "name": "KAGURA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.5,
+        "Mobility": 4.0,
+        "Utility": 4.0,
+        "Durability": 3.25,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H067",
+      "name": "KAJA",
+      "class": "FIGHTER, SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 4.0,
+        "Mobility": 3.75,
+        "Utility": 4.0,
+        "Durability": 3.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H068",
+      "name": "KALEA",
+      "class": "FIGHTER, SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.5,
+        "Mobility": 4.5,
+        "Utility": 5.0,
+        "Durability": 4.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H069",
+      "name": "KARRIE",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 1.75,
+        "Mobility": 2.0,
+        "Utility": 3.5,
+        "Durability": 1.0,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H070",
+      "name": "KARINA",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 1.0,
+        "Mobility": 3.5,
+        "Utility": 2.5,
+        "Durability": 2.0,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H071",
+      "name": "KHALEED",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 2.75,
+        "Mobility": 3.0,
+        "Utility": 3.75,
+        "Durability": 3.0,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H072",
+      "name": "KHUFRA",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 3.75,
+        "Mobility": 2.75,
+        "Utility": 4.0,
+        "Durability": 4.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H073",
+      "name": "KIMMY",
+      "class": "MAGE, MARKSMAN",
+      "roles": [
+        "GOLD LANE",
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 4.25,
+        "Mobility": 2.75,
+        "Utility": 4.25,
+        "Durability": 2.0,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H074",
+      "name": "LANCELOT",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.5,
+        "Mobility": 5.0,
+        "Utility": 4.0,
+        "Durability": 3.5,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H075",
+      "name": "LAPU-LAPU",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 5.0,
+        "Mobility": 4.0,
+        "Utility": 5.0,
+        "Durability": 4.25,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H076",
+      "name": "LAYLA",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.0,
+        "Crowd Control": 2.0,
+        "Mobility": 1.25,
+        "Utility": 1.75,
+        "Durability": 1.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H077",
+      "name": "LEOMORD",
+      "class": "FIGHTER",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 2.0,
+        "Mobility": 3.75,
+        "Utility": 3.75,
+        "Durability": 3.25,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H078",
+      "name": "LESLEY",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 1.25,
+        "Mobility": 1.25,
+        "Utility": 1.75,
+        "Durability": 1.0,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H079",
+      "name": "LING",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.5,
+        "Mobility": 5.0,
+        "Utility": 3.5,
+        "Durability": 2.75,
+        "Offense": 5.0
+      }
+    },
+    {
+      "id": "H080",
+      "name": "LOLITA",
+      "class": "SUPPORT, TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 3.5,
+        "Mobility": 3.0,
+        "Utility": 4.0,
+        "Durability": 4.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H081",
+      "name": "LOU YI",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.25,
+        "Mobility": 3.0,
+        "Utility": 4.0,
+        "Durability": 2.25,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H082",
+      "name": "LUKAS",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.25,
+        "Mobility": 4.0,
+        "Utility": 4.0,
+        "Durability": 3.75,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H083",
+      "name": "LUNOX",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.25,
+        "Mobility": 3.0,
+        "Utility": 3.75,
+        "Durability": 2.25,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H084",
+      "name": "LYLIA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 3.0,
+        "Mobility": 2.75,
+        "Utility": 1.5,
+        "Durability": 2.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H085",
+      "name": "MARCEL",
+      "class": "SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 4.5,
+        "Mobility": 5.0,
+        "Utility": 5.0,
+        "Durability": 4.5,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H086",
+      "name": "MARTIS",
+      "class": "FIGHTER",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 2.25,
+        "Mobility": 3.25,
+        "Utility": 3.0,
+        "Durability": 2.25,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H087",
+      "name": "MASHA",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.0,
+        "Mobility": 2.5,
+        "Utility": 3.5,
+        "Durability": 2.25,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H088",
+      "name": "MATHILDA",
+      "class": "ASSASSIN, SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 4.0,
+        "Mobility": 4.75,
+        "Utility": 4.75,
+        "Durability": 3.75,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H089",
+      "name": "MELISSA",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 2.25,
+        "Mobility": 1.75,
+        "Utility": 2.0,
+        "Durability": 1.5,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H090",
+      "name": "MINOTAUR",
+      "class": "SUPPORT, TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.25,
+        "Crowd Control": 2.25,
+        "Mobility": 2.0,
+        "Utility": 2.0,
+        "Durability": 1.5,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H091",
+      "name": "MINSITTHAR",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 3.75,
+        "Mobility": 2.25,
+        "Utility": 3.5,
+        "Durability": 2.75,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H092",
+      "name": "MIYA",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 5.0,
+        "Mobility": 3.0,
+        "Utility": 4.25,
+        "Durability": 4.5,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H093",
+      "name": "MOSKOV",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.5,
+        "Mobility": 4.0,
+        "Utility": 3.25,
+        "Durability": 2.25,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H094",
+      "name": "NANA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.0,
+        "Crowd Control": 3.0,
+        "Mobility": 1.5,
+        "Utility": 2.0,
+        "Durability": 1.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H095",
+      "name": "NATALIA",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.5,
+        "Mobility": 2.0,
+        "Utility": 3.0,
+        "Durability": 2.25,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H096",
+      "name": "NATAN",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.5,
+        "Mobility": 3.0,
+        "Utility": 3.0,
+        "Durability": 2.0,
+        "Offense": 2.5
+      }
+    },
+    {
+      "id": "H097",
+      "name": "NOLAN",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 2.25,
+        "Mobility": 4.75,
+        "Utility": 3.5,
+        "Durability": 2.5,
+        "Offense": 4.5
+      }
+    },
+    {
+      "id": "H098",
+      "name": "NOVARIA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.5,
+        "Mobility": 2.5,
+        "Utility": 3.5,
+        "Durability": 2.0,
+        "Offense": 4.25
+      }
+    },
+    {
+      "id": "H099",
+      "name": "OBSIDIA",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 1.5,
+        "Mobility": 2.25,
+        "Utility": 2.5,
+        "Durability": 2.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H100",
+      "name": "ODETTE",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 2.75,
+        "Mobility": 1.75,
+        "Utility": 2.0,
+        "Durability": 1.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H101",
+      "name": "PAQUITO",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 2.5,
+        "Mobility": 2.75,
+        "Utility": 3.25,
+        "Durability": 3.0,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H102",
+      "name": "PHARSA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.25,
+        "Mobility": 3.5,
+        "Utility": 3.5,
+        "Durability": 2.5,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H103",
+      "name": "PHOVEUS",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.75,
+        "Mobility": 2.5,
+        "Utility": 5.0,
+        "Durability": 3.75,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H104",
+      "name": "POPOL AND KUPA",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 2.0,
+        "Crowd Control": 2.75,
+        "Mobility": 1.25,
+        "Utility": 1.0,
+        "Durability": 1.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H105",
+      "name": "RAFAELA",
+      "class": "SUPPORT",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 2.75,
+        "Mobility": 1.75,
+        "Utility": 3.5,
+        "Durability": 1.5,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H106",
+      "name": "ROGER",
+      "class": "FIGHTER, MARKSMAN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.25,
+        "Mobility": 3.25,
+        "Utility": 3.0,
+        "Durability": 3.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H107",
+      "name": "RUBY",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 4.0,
+        "Mobility": 3.25,
+        "Utility": 4.25,
+        "Durability": 4.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H108",
+      "name": "SABER",
+      "class": "ASSASSIN",
+      "roles": [
+        "JUNGLING",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.75,
+        "Mobility": 1.75,
+        "Utility": 1.0,
+        "Durability": 1.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H109",
+      "name": "SELENA",
+      "class": "ASSASSIN, MAGE",
+      "roles": [
+        "JUNGLING",
+        "MID LANE",
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.0,
+        "Mobility": 3.5,
+        "Utility": 4.25,
+        "Durability": 2.75,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H110",
+      "name": "SILVANNA",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 2.0,
+        "Crowd Control": 3.0,
+        "Mobility": 2.0,
+        "Utility": 2.0,
+        "Durability": 2.0,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H111",
+      "name": "SORA",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 2.25,
+        "Mobility": 3.25,
+        "Utility": 3.5,
+        "Durability": 3.25,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H112",
+      "name": "SOYOU",
+      "class": "ASSASSIN, FIGHTER",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.5,
+        "Mobility": 3.0,
+        "Utility": 3.75,
+        "Durability": 3.0,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H113",
+      "name": "SUN",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.0,
+        "Mobility": 2.75,
+        "Utility": 2.0,
+        "Durability": 3.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H114",
+      "name": "TERIZLA",
+      "class": "FIGHTER, TANK",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 3.0,
+        "Mobility": 2.25,
+        "Utility": 4.0,
+        "Durability": 4.0,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H115",
+      "name": "THAMUZ",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.0,
+        "Mobility": 2.25,
+        "Utility": 3.0,
+        "Durability": 3.25,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H116",
+      "name": "TIGREAL",
+      "class": "TANK",
+      "roles": [
+        "ROAMING"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 4.0,
+        "Mobility": 2.5,
+        "Utility": 4.5,
+        "Durability": 4.25,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H117",
+      "name": "URANUS",
+      "class": "TANK",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 3.0,
+        "Mobility": 2.0,
+        "Utility": 3.0,
+        "Durability": 4.25,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H118",
+      "name": "VALE",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 2.25,
+        "Mobility": 1.25,
+        "Utility": 2.5,
+        "Durability": 1.0,
+        "Offense": 2.75
+      }
+    },
+    {
+      "id": "H119",
+      "name": "VALENTINA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 5.0,
+        "Crowd Control": 3.0,
+        "Mobility": 2.25,
+        "Utility": 4.0,
+        "Durability": 2.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H120",
+      "name": "VALIR",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.0,
+        "Crowd Control": 2.5,
+        "Mobility": 1.75,
+        "Utility": 2.0,
+        "Durability": 1.75,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H121",
+      "name": "VEXANA",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.25,
+        "Crowd Control": 2.25,
+        "Mobility": 1.5,
+        "Utility": 2.0,
+        "Durability": 1.75,
+        "Offense": 3.0
+      }
+    },
+    {
+      "id": "H122",
+      "name": "WANWAN",
+      "class": "MARKSMAN",
+      "roles": [
+        "GOLD LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.75,
+        "Crowd Control": 2.0,
+        "Mobility": 2.5,
+        "Utility": 2.5,
+        "Durability": 2.75,
+        "Offense": 3.5
+      }
+    },
+    {
+      "id": "H123",
+      "name": "X BORG",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.5,
+        "Crowd Control": 2.25,
+        "Mobility": 2.75,
+        "Utility": 4.0,
+        "Durability": 4.5,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H124",
+      "name": "XAVIER",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.0,
+        "Crowd Control": 2.25,
+        "Mobility": 1.25,
+        "Utility": 2.5,
+        "Durability": 1.0,
+        "Offense": 2.0
+      }
+    },
+    {
+      "id": "H125",
+      "name": "YI SUNSHIN",
+      "class": "ASSASSIN, MARKSMAN",
+      "roles": [
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 4.25,
+        "Crowd Control": 3.0,
+        "Mobility": 4.75,
+        "Utility": 4.0,
+        "Durability": 4.0,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H126",
+      "name": "YIN",
+      "class": "ASSASSIN, FIGHTER",
+      "roles": [
+        "EXP LANE",
+        "JUNGLING"
+      ],
+      "scores": {
+        "Difficulty": 3.25,
+        "Crowd Control": 2.75,
+        "Mobility": 2.25,
+        "Utility": 2.0,
+        "Durability": 3.0,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H127",
+      "name": "YUZHONG",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 2.75,
+        "Mobility": 3.0,
+        "Utility": 4.0,
+        "Durability": 3.75,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H128",
+      "name": "YVE",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.5,
+        "Crowd Control": 4.0,
+        "Mobility": 2.0,
+        "Utility": 4.5,
+        "Durability": 1.25,
+        "Offense": 3.75
+      }
+    },
+    {
+      "id": "H129",
+      "name": "ZETIAN",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.75,
+        "Crowd Control": 3.0,
+        "Mobility": 2.0,
+        "Utility": 3.75,
+        "Durability": 1.25,
+        "Offense": 3.25
+      }
+    },
+    {
+      "id": "H130",
+      "name": "ZHASK",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 3.0,
+        "Crowd Control": 2.5,
+        "Mobility": 2.0,
+        "Utility": 3.0,
+        "Durability": 1.25,
+        "Offense": 2.25
+      }
+    },
+    {
+      "id": "H131",
+      "name": "ZHUXIN",
+      "class": "MAGE",
+      "roles": [
+        "MID LANE"
+      ],
+      "scores": {
+        "Difficulty": 4.0,
+        "Crowd Control": 3.75,
+        "Mobility": 3.5,
+        "Utility": 5.0,
+        "Durability": 2.75,
+        "Offense": 4.0
+      }
+    },
+    {
+      "id": "H132",
+      "name": "ZILONG",
+      "class": "FIGHTER",
+      "roles": [
+        "EXP LANE"
+      ],
+      "scores": {
+        "Difficulty": 2.75,
+        "Crowd Control": 1.0,
+        "Mobility": 2.25,
+        "Utility": 1.0,
+        "Durability": 2.25,
+        "Offense": 2.5
+      }
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Difficulty",
+      "type": "cost"
+    },
+    {
+      "name": "Crowd Control",
+      "type": "benefit"
+    },
+    {
+      "name": "Mobility",
+      "type": "benefit"
+    },
+    {
+      "name": "Utility",
+      "type": "benefit"
+    },
+    {
+      "name": "Durability",
+      "type": "benefit"
+    },
+    {
+      "name": "Offense",
+      "type": "benefit"
+    }
+  ],
+  "ahp": {
+    "JUNGLING": {
+      "weights": [
+        0.429126,
+        0.240889,
+        0.156236,
+        0.073456,
+        0.067087,
+        0.033206
+      ],
+      "lambda_max": 8.2065,
+      "ci": 0.4413,
+      "cr": 0.3559,
+      "consistent": false
+    },
+    "MID LANE": {
+      "weights": [
+        0.372287,
+        0.276179,
+        0.163599,
+        0.088241,
+        0.067499,
+        0.032195
+      ],
+      "lambda_max": 7.8272,
+      "ci": 0.3654,
+      "cr": 0.2947,
+      "consistent": false
+    },
+    "EXP LANE": {
+      "weights": [
+        0.28484,
+        0.3083,
+        0.146168,
+        0.13152,
+        0.085951,
+        0.043221
+      ],
+      "lambda_max": 8.2466,
+      "ci": 0.4493,
+      "cr": 0.3624,
+      "consistent": false
+    },
+    "ROAMING": {
+      "weights": [
+        0.388997,
+        0.259927,
+        0.143803,
+        0.110566,
+        0.070616,
+        0.02609
+      ],
+      "lambda_max": 8.3058,
+      "ci": 0.4612,
+      "cr": 0.3719,
+      "consistent": false
+    },
+    "GOLD LANE": {
+      "weights": [
+        0.353689,
+        0.224575,
+        0.109868,
+        0.086867,
+        0.130718,
+        0.094284
+      ],
+      "lambda_max": 5.9891,
+      "ci": -0.0022,
+      "cr": -0.0018,
+      "consistent": true
+    }
+  }
+}
